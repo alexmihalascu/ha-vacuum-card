@@ -2,22 +2,24 @@
 
 Animated Home Assistant Lovelace card for robot vacuums.
 
+![Robot vacuum card while cleaning, with demo data](screenshot.png)
+
 ## Installation
 
 Add this repository to HACS as a custom **Dashboard** repository and install it.
 
 ```yaml
 type: custom:vacuum-card
-entity: vacuum.mhl_robo
+entity: vacuum.robot
 name: Rowenta X-Plorer 75s
 room: Sufragerie
 sensors:
-  battery: sensor.mhl_robo_battery
-  area: sensor.mhl_robo_cleaning_area
-  time: sensor.mhl_robo_cleaning_time
-  filter: sensor.mhl_robo_filter_lifetime
-  side_brush: sensor.mhl_robo_side_brush_lifetime
-  roll_brush: sensor.mhl_robo_rolling_brush_lifetime
+  battery: sensor.robot_battery
+  area: sensor.robot_cleaning_area
+  time: sensor.robot_cleaning_time
+  filter: sensor.robot_filter_lifetime
+  side_brush: sensor.robot_side_brush_lifetime
+  roll_brush: sensor.robot_rolling_brush_lifetime
 fan_speeds: [gentle, normal, strong]
 ```
 
